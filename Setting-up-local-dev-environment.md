@@ -3,7 +3,7 @@ Prerequisites: Git (see [here](https://www.atlassian.com/git/tutorials/install-g
 Use your terminal or [Git Bash](https://gitforwindows.org/)(Windows) for running the commands in the wiki.
 
 ## 1. Install NodeJS
-*MacOS/Linux: Recommended to use NVM (node version manager). Download and run install script:
+* MacOS/Linux: Recommended to use NVM (node version manager). Download and run install script:
 ```
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
 ```
@@ -13,7 +13,7 @@ nvm install --lts
 nvm use --lts
 ```
 
-*Windows: Download [NodeJS](https://nodejs.org/en/download/) and install.
+* Windows: Download [NodeJS](https://nodejs.org/en/download/) and install.
 
 ***
 
